@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator PDF</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar: Wyszukiwarka -->
+        <aside class="sidebar" id="sidebar">
+            <h2>Wyszukiwanie semantyczne</h2>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Szukaj PDFow po znaczeniu...">
+                <button id="searchBtn" onclick="doSearch()">Szukaj</button>
+            </div>
+            <div id="searchResults" class="search-results"></div>
+
+            <h3>Ostatnie PDFy</h3>
+            <div id="pdfList" class="pdf-list"></div>
+        </aside>
+
+        <!-- Glowna czesc: Chat + podglad PDF -->
+        <main class="main-content">
+            <header>
+                <h1>Generator PDF</h1>
+                <p>Opisz dokument a AI stworzy dla Ciebie ladnego PDFa.</p>
+            </header>
+
+            <div class="chat-and-viewer">
+                <!-- Panel czatu -->
+                <div class="chat-panel">
+                    <div id="chatMessages" class="chat-messages">
+                        <div class="message bot-message">
+                            Hej! Opisz jakiego PDFa chcesz. Na przyklad:
+                            <em>"Stworz profesjonalny raport o energii odnawialnej z wykresami i statystykami"</em>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <textarea id="chatInput" placeholder="Opisz swojego PDFa..." rows="3"
+                            onkeydown="if(event.key==='Enter' && !event.shiftKey){event.preventDefault();sendMessage()}"></textarea>
+                        <button id="sendBtn" onclick="sendMessage()">Generuj PDF</button>
+                    </div>
+                </div>
+
+                <!-- Podglad PDF -->
+                <div class="pdf-viewer">
+                    <div id="pdfPlaceholder" class="pdf-placeholder">
+                        <p>Twoj wygenerowany PDF pojawi sie tutaj</p>
+                    </div>
+                    <iframe id="pdfFrame" class="pdf-frame" style="display:none;"></iframe>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

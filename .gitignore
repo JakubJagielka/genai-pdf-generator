@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+output/*.pdf
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+qdrant_data/

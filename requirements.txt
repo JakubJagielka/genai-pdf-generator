@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+openai
+reportlab
+qdrant-client
+numpy
+python-dotenv
