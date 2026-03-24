@@ -19,7 +19,7 @@ def get_llm_client() -> AzureOpenAI:
     """Tworzy i zwraca klienta Azure OpenAI."""
     # TODO: Zainicjalizuj klienta AzureOpenAI uzywajac zmiennych srodowiskowych
     # Podpowiedz: Potrzebujesz AZURE_OPENAI_API_KEY, AZURE_OPENAI_ENDPOINT
-    # Uzyj api_version="2024-10-21"
+    # Uzyj api_version="2024-12-01-preview"
     pass
 
 
